@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- these settings tell the browser how to display and describe this page -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Tomasz Fornal.">
+  <!-- this title appears in the browser tab -->
+  <title>Contact | Tomasz Fornal</title>
+  <!-- this loads the stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!-- the top ID gives the footer link a place to return to -->
+
+<body id="top">
+  <!-- this header contains the website name and navigation links -->
+  <header>
+    <nav class="container">
+      <!-- this link returns visitors to the home page -->
+      <a class="site-name" href="index.html">Tomasz Fornal</a>
+      <!-- this navigation list provides a link to each page -->
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About me</a></li>
+        <li><a href="interests.html">Interests</a></li>
+        <li><a href="travels.html">My travels</a></li>
+        <li><a href="favourites.html">Favourites</a></li>
+        <li><a href="pets.html">Pets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header>
+      <p class="label">Get in touch</p>
+      <h1>Contact me.</h1>
+      <p>Use the form below to send me a message.</p>
+    </header>
+
+
+    <form main action="mailto:20122223@setu.ie" method="post" enctype="text/plain">
+      <div class="form-row">
+        <label for="contactname">Name: </label>
+        <input type="text" name="contactname" id="contactname" autofocus required pattern="[A-Z][a-z]+( [A-Z][a-z]+)*"
+          title="Please enter a valid name. Each name must start with a capital letter followed by lowercase letters.">
+      </div>
+
+      <div class="form-row">
+        <label for="email">Email Address: </label>
+        <input type="email" name="email" id="email" required
+          pattern="[a-z A-Z 0-9 ._%+-]+@[a-z A-Z 0-9 .-]+\.[a-z A-Z]{2,}"
+          title="Please enter a valid email address, e.g. name@example.com.">
+      </div>
+
+      <fieldset class="form-row">
+        <legend>Do you like my website? </legend>
+
+        <label for="yes">
+          <input type="radio" name="website" value="Yes" id="yes">
+          Yes</label>
+
+        <label for="no">
+          <input type="radio" name="website" value="No" id="no">
+          No</label>
+      </fieldset>
+
+      <div class="form-row">
+        <label for="age">What is your favourite number? (1-100) </label>
+        <input type="number" name="age" id="age" min="1" max="100" required title="Please enter your favourite number.">
+      </div>
+
+      <div class="form-row">
+        <label for="date">By what date do you want me to reply to you? </label>
+        <input type="date" name="date" id="date" required title="Please select a date.">
+      </div>
+
+      <div class="form-row">
+        <label for="reason">Why are you trying to contact me? </label>
+        <select name="reason" id="reason" required>
+          <option value="">Please select an option</option>
+          <option>Feedback about your website</option>
+          <option>Found a bug in your website</option>
+          <option>Request more information</option>
+          <option>Just want to say hello</option>
+        </select>
+      </div>
+
+      <p>
+        Please write your enquiry below.
+      </p>
+
+      <div class="form-row">
+        <label for="details">
+          Type in your message here please. 
+        </label>
+        <textarea name="details" id="details"></textarea>
+      </div>
+
+      <button type="submit">Send Message</button>
+      <button type="reset">Clear the Info</button>
+
+    </form>
+
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <p>&copy; 2026 Tomasz Fornal</p>
+      <p>My Personal Website</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+
+</html>

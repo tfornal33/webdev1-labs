@@ -1,0 +1,420 @@
+/* applies border-box sizing and the shared font to every element */
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* sets the basic page text, spacing, and background */
+body {
+  margin: 0;
+  line-height: 1.6;
+  color: #202020;
+  background-color: #ffffff;
+  background-image: url("../images/background.png");
+  background-repeat: repeat;
+  background-size: 320px 320px;
+}
+
+/* keeps the page content centred and stops it getting too wide */
+.container {
+  width: 90%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* gives every heading the same colour and line height */
+h1,
+h2,
+h3 {
+  color: #202020;
+  line-height: 1.2;
+}
+
+/* makes the biggest heading a bit larger */
+h1 {
+  font-size: 2.75rem;
+  margin: 0 0 20px;
+}
+
+/* sizes the second-level headings and adds some space */
+h2 {
+  font-size: 1.75rem;
+  margin: 32px 0 16px;
+}
+
+/* gives the third-level headings their size and spacing */
+h3 {
+  font-size: 1.15rem;
+  margin: 0 0 12px;
+}
+
+/* gives normal links a green colour */
+a {
+  color: darkgreen;
+}
+
+/* makes links you've visited a different colour */
+a:visited {
+  color: darkslateblue;
+}
+
+/* changes the link colour while it is being clicked */
+a:active {
+  color: #8b2d2d;
+}
+
+/* puts a thin line under the header */
+header {
+  border-bottom: 1px solid white;
+}
+
+/* lines the website name and navigation up across the header */
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 18px 0;
+}
+
+/* makes the website name a plain, bold link */
+.site-name {
+  color: #202020;
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+/* puts navigation links in a row and removes the bullets */
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* tidies up the navigation and top links */
+nav a,
+a[href="#top"] {
+  display: block;
+  padding: 8px 0;
+  color: #202020;
+  text-decoration: none;
+}
+
+/* underlines navigation links when they are hovered */
+nav a:hover,
+a[href="#top"]:hover,
+.site-name:hover {
+  text-decoration: underline;
+}
+
+/* styles the small labels used around the site */
+.label,
+.card-label {
+  color: #666666;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+/* adds space above and below the main content */
+main {
+  padding-top: 48px;
+  padding-bottom: 56px;
+}
+
+/* puts the home-page introduction and photo side by side */
+.home-introduction {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  margin-bottom: 48px;
+}
+
+/* gives the home-page text plenty of room */
+.home-introduction > div {
+  flex: 1 1 55%;
+}
+
+/* gives figures a basic width and removes default spacing */
+figure {
+  flex: 0 1 360px;
+  margin: 0;
+}
+
+/* stops images getting wider than their container */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* makes image captions small and black */
+figcaption {
+  padding-top: 8px;
+  color: black;
+  font-size: 0.8rem;
+}
+
+/* makes the main action look like a simple dark button */
+.button {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 16px;
+  border: 1px solid #202020;
+  background: #202020;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* swaps the button colours when it is hovered */
+.button:hover {
+  background: #ffffff;
+  color: #202020;
+}
+
+/* puts cards in a flexible row and lets them wrap */
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+/* gives each card a border, white background, and vertical layout */
+article {
+  flex: 1 1 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px;
+  border: 1px solid grey;
+  background-color: #ffffffad;
+}
+
+/* pushes each card link to the bottom */
+article > a {
+  margin-top: auto;
+  font-size: 0.999999999rem;
+  font-weight: bold;
+}
+
+
+/* puts main content and supporting content in flexible columns */
+.content-columns {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+/* gives the main section more room than the aside */
+.content-columns > section {
+  flex: 400px;
+}
+
+/* gives the aside a simple bordered panel */
+aside {
+  flex: 1 1 260px;
+  padding: 24px;
+  border: 1px solid #dddddd;
+  background: rgba(206, 206, 206, 0.24);
+}
+
+/* styles fact labels as small, bold, uppercase text */
+aside dt {
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-top: 12px;
+}
+
+/* adds space around the answers in the fact list */
+aside dd {
+  margin: 2px 0 12px;
+}
+
+/* adds a small gap after list items */
+.steps li,
+.resource-list li,
+.detail-list li {
+  margin-bottom: 8px;
+}
+
+/* makes the quotation stand out in a simple gray panel */
+.quote {
+  margin-top: 40px;
+  padding: 32px;
+  border-left: 4px solid #202020;
+  background: lightgray;
+}
+
+/* sizes the quote text */
+.quote blockquote {
+  max-width: 750px;
+  margin: 0 0 12px;
+  font-size: 1.5rem;
+  line-height: 1.4;
+}
+
+/* tidies up Steve Jobs */
+.quote p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* puts the feature image beside its text */
+.feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+
+/* gives the feature image some extra room */
+.feature figure {
+  flex: 0 1 500px;
+}
+
+/* makes the travel table fill the page and join its borders */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  table-layout: fixed;
+}
+
+/* adds padding, borders, and top alignment to table cells */
+th,
+td {
+  padding: 12px;
+  border: 1px solid #dddddd;
+  vertical-align: top;
+}
+
+/* gives the table heading row a dark background */
+thead {
+  background: #202020;
+  color: #ffffff;
+}
+
+/* shades every other table row so it is easier to read */
+tbody tr:nth-of-type(even) {
+  background: white;
+}
+
+/* shades every other table row so it is easier to read */
+tbody tr:nth-of-type(odd) {
+  background: lightgray;
+}
+
+/* highlights a table row when you hover over it */
+tbody tr:hover {
+  background: #cccccc;
+}
+
+/* styles the table's summary row */
+tfoot {
+  background: rgba(184, 184, 184, 0.178);
+  font-weight: bold;
+}
+
+/* puts a line above the footer */
+footer {
+  border-top: 1px solid #dddddd;
+}
+
+/* lines up the footer information and adds some padding */
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 24px;
+  padding: 24px 0;
+  font-size: 0.8rem;
+}
+
+/* highlight valid inputs in green */
+form#booking input[type="text"]:valid,
+form#booking input[type="date"]:valid,
+form#booking input[type="email"]:valid,
+form#booking input[type="number"]:valid {
+  color: green;
+}
+
+/* highlight invalid inputs in red */
+form#booking input[type="text"]:invalid,
+form#booking input[type="date"]:invalid,
+form#booking input[type="email"]:invalid,
+form#booking input[type="number"]:invalid {
+  color: red;
+  border-color: red;
+}
+
+/* styles the form rows to be flexible and wrap on smaller screens and adds margin to separate the rows */
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+/* styles the grid */
+.ui.grid.stackable.container {
+  display: block;
+  margin: 0 auto;
+  padding: 18px 0;
+}
+
+/* styles the tabular menu to be flexible and wrap on smaller screens and adds gap between the items */
+.ui.tabular.menu {
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* styles the tabular menu items to have no margin, padding, border, and background and sets the color to dark gray */
+.ui.tabular.menu .item {
+  margin: 0;
+  padding: 8px 0;
+  border: 0;
+  border-radius: 0;
+  color: rgb(43, 43, 43);
+  background: transparent;
+}
+
+/* styles the active tabular menu item to have bold font weight and dark gray color */
+.ui.tabular.menu .active.item {
+  color: #202020;
+  background: transparent;
+  font-weight: bold;
+}
+
+/* sets the background color of the table header to dark gray and the text color to white */
+.ui.table > thead > tr > th {
+  background-color: rgb(90, 90, 90);
+  color: white;
+  font-weight: bold;
+}
+
+/* sets the table to have a border */
+.ui.table {
+  border: 1px solid black;
+}
+
+/* sets the background color of odd table rows to light gray */
+.ui.table > tbody > tr:nth-child(odd) {
+  background-color: rgb(192, 192, 192) !important;
+}
+
+
+.ui.table > tbody > tr:nth-child(even) {
+  background-color: rgb(167, 167, 167) !important;
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- these settings tell the browser how to display and describe this page -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="My travels - a personal website by Tomasz Fornal.">
+  <!-- this title appears in the browser tab -->
+  <title>My travels | Tomasz Fornal</title>
+  <!-- this loads the stylesheet shared by every page -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!-- the top ID gives the footer link a place to return to -->
+
+<body id="top">
+  <!-- this header contains the website name and navigation links -->
+  <header>
+    <nav class="container">
+      <!-- this link returns visitors to the home page -->
+      <a class="site-name" href="index.html">Tomasz Fornal</a>
+      <!-- this navigation list provides a link to each page -->
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About me</a></li>
+        <li><a href="interests.html">Interests</a></li>
+        <li><a href="travels.html">My travels</a></li>
+        <li><a href="favourites.html">Favourites</a></li>
+        <li><a href="pets.html">Pets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- this main element contains the unique content of the Travels page -->
+  <main class="container">
+    <!-- this introduction gives the page title -->
+    <header>
+      <p class="label">3 / Places to explore</p>
+      <h1>The places I'd love to explore.</h1>
+    </header>
+
+    <!-- this wrapper places the destination list beside links for trip research -->
+    <div class="content-columns">
+      <!-- this ordered list numbers the destinations I want to visit -->
+      <section>
+        <h2>Places I'd like to visit</h2>
+        <ol class="steps">
+          <li>South Korea: I’d love to explore the futuristic technology, the culture and most importantly the beautiful scenery.</li>
+          <li>Taiwan: Taiwan has fascinating landscapes and I'd like to visit the famous landmarks like Taipei 101. Is also love to try their local cuisine. </li>
+          <li>Brazil: Best know for its vibrant culture and carnivals. Seeing Christ the Redemeer in Rio de Janeiro would be amazing. I'd also like to visit the amazon rainforest.</li>
+        </ol>
+      </section>
+
+      <!-- this aside groups links to official travel information -->
+      <aside>
+        <p class="label">Useful links</p>
+        <h2>Travel inspiration</h2>
+        <p>Links open in a new tab.</p>
+        <!-- these links open the tourism websites in a separate browser tab -->
+        <ul class="resource-list">
+          <li><a href="https://english.visitkorea.or.kr/svc/main/index.do" target="_blank" rel="noreferrer">Visit
+              Korea</a></li>
+          <li><a href="https://discover.tw/" target="_blank" rel="noreferrer">Discover Taiwan</a></li>
+          <li><a href="https://visitbrasil.com/en/" target="_blank" rel="noreferrer">Visit Brazil</a></li>
+        </ul>
+      </aside>
+    </div>
+
+    <!-- this section describes my planned trip and shows its schedule -->
+    <section>
+      <h2>My travel itinerary</h2>
+      <p>My next trip is to Kraków, Poland. My girlfriend and I are travelling to Zakopane, close to the Tatra
+        Mountains, for one day, and then we will go to a Polish rap concert the next day in Kraków.</p>
+
+      <!-- this table organizes each travel day by place and activity -->
+      <table>
+        <!-- these headings name the information shown in each column -->
+        <thead>
+          <tr>
+            <th scope="col">Day</th>
+            <th scope="col">Place</th>
+            <th scope="col">Activity</th>
+          </tr>
+        </thead>
+        <!-- these rows list the places and activities planned for each day -->
+        <tbody>
+          <tr>
+            <th scope="row" rowspan="2">Day 1</th>
+            <td>Kraków Airport</td>
+            <td>Flight from Dublin Airport</td>
+          </tr>
+          <tr>
+            <td>Zakopane</td>
+            <td>Explore the mountains</td>
+          </tr>
+          <tr>
+            <th scope="row">Day 2</th>
+            <td>Kraków</td>
+            <td>See the Wawel Dragon</td>
+          </tr>
+          <tr>
+            <th scope="row">Day 3</th>
+            <td>Kraków</td>
+            <td>Attend the concert</td>
+          </tr>
+        </tbody>
+        <!-- this final row summarizes the total number of travel days -->
+        <tfoot>
+          <tr>
+            <th scope="row" colspan="3">Total days in Poland: 3</th>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+  </main>
+
+  <!-- this footer shows the site copyright, name, and back-to-top link -->
+  <footer>
+    <div class="container footer-row">
+      <p>&copy; 2026 Tomasz Fornal</p>
+      <p>My Personal Website</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+
+</html>
